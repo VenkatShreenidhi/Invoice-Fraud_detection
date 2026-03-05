@@ -1,0 +1,49 @@
+# ── Dataset files (download manually — see README) ──────────────────────────
+data/
+*.xlsx
+*.csv
+
+# ── Model artifacts ──────────────────────────────────────────────────────────
+model/artifacts/
+*.pkl
+*.joblib
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Environment variables (API keys, AWS credentials) ────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── AWS ──────────────────────────────────────────────────────────────────────
+.aws/
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Jupyter (if used for exploration) ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
