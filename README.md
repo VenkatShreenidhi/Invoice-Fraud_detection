@@ -160,6 +160,19 @@ curl http://localhost:8000/audit/logs
 curl http://localhost:8000/audit/logs?risk=High&limit=20
 ```
 
+## Sample output
+
+Input — suspicious invoice payload:
+![Request payload](screenshots/request_payload.png)
+
+Output — model flags it as Low risk:
+![Low risk response](screenshots/low_risk_response.png)
+
+Input — suspicious invoice payload:
+![Request payload](screenshots/request_payload_2.png)
+
+Output — model flags it as High risk:
+![High risk response](screenshots/high_risk_response.png)
 ---
 
 ## Risk classification
